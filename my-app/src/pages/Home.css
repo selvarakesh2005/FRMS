@@ -1,0 +1,98 @@
+.home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+  min-height: 80vh;
+  background: #fff9f0;
+}
+
+.home-text {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.home-text h1 {
+  font-size: 3rem;
+  color: #e63946;
+}
+
+.home-text p {
+  font-size: 1.25rem;
+  margin: 1rem 0;
+}
+
+.home-buttons button {
+  margin: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background-color: #e63946;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.home-buttons button:hover {
+  background-color: #d62828;
+}
+.home-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -80px;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  background-color: transparent;
+}
+.quality-section {
+  padding: 4rem 2rem;
+  background-color: #fdfdfd;
+  text-align: center;
+}
+
+.quality-section h2 {
+  font-size: 2.5rem;
+  color: #e63946;
+  margin-bottom: 2rem;
+}
+
+.quality-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.quality-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 2rem 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.quality-card:hover {
+  transform: translateY(-8px);
+}
+
+.quality-card span {
+  font-size: 2.5rem;
+}
+
+.quality-card h3 {
+  color: #333;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.quality-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
